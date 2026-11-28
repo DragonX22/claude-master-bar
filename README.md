@@ -33,3 +33,7 @@ In the desktop app, where `/plugin` does not run: click + next to the prompt box
 ## Turn it off
 
 Run `/plugin`, or `claude plugin disable master-bar@claude-master-bar`.
+
+## License
+
+MIT. See [LICENSE](LICENSE).
