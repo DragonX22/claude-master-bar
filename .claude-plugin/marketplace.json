@@ -1,0 +1,11 @@
+{
+  "name": "claude-master-bar",
+  "owner": { "name": "DragonX22" },
+  "plugins": [
+    {
+      "name": "master-bar",
+      "source": "./",
+      "description": "A bar above the Claude Code prompt: context and 5h/7d usage rings, prompt cache warm/cold timer, and a Master prompt button that rewrites your draft"
+    }
+  ]
+}

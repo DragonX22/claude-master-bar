@@ -1,0 +1,15 @@
+{
+  "name": "master-bar",
+  "version": "0.1.0",
+  "description": "A bar above the prompt: context and 5h/7d usage rings, prompt cache warm/cold timer, and a Master prompt button that rewrites your draft",
+  "types": "./types/index.d.ts",
+  "userConfig": {
+    "model": {
+      "type": "string",
+      "title": "Master prompt model",
+      "description": "The model that rewrites your draft when you press Master prompt",
+      "default": "opus",
+      "options": ["opus", "sonnet", "haiku"]
+    }
+  }
+}
